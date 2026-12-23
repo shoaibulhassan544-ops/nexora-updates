@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "kind": "app",
-  "file": "nexora-app-1.0.4.zip",
-  "size": 126174,
-  "sha256": "8710c691d63ebb3c8225f8c6e8f9304c7d7ad1c75fd0cd0357e849e1b5974c6e",
-  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/nexora-app-1.0.4.zip",
+  "file": "nexora-app-1.0.5.zip",
+  "size": 128051,
+  "sha256": "0d27967eb1ce72c6e2b5aa027172583f38ad0d5827f9fff19e4a833c3927707e",
+  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/nexora-app-1.0.5.zip",
   "notes": "Bot / App update: sirf app code badla hai, Chromium wohi rahe ga."
 }
