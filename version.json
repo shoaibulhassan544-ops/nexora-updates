@@ -1,7 +1,1 @@
-{
-  "version": "1.0.1",
-  "size": 339186831,
-  "sha256": "70a0cfa52dda92d49cd791d2dc8cb30f612ba4971ec8cc446347b67544a7dee7",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=19Om_72pvToPiGnZoUaQoc4g3lypt5bL9&export=download&confirm=t",
-  "notes": "Design HTML jaisa same kar diya hai: logo, sidebar, icons aur saaray tabs. NEXORA Browser ab asal Chromium hai jo app ke saath install hota hai. Bot 01 me encrypted credential vault, TOTP code aur copy-ready maloomat aa gayi hai. Agli update app ke andar se ho jayegi."
-}
+{"downloadUrl":"https://drive.usercontent.google.com/download?id=19Om_72pvToPiGnZoUaQoc4g3lypt5bL9&export=download&confirm=t","notes":"Automation Bots ka naya andaz aa gaya hai: sirf do card, Bot 01 Facebook Login aur Bot 02 Multi-Profile URL Manager. Run dabane par proper mini window khulti hai jis me saari settings, stats, progress aur console aik hi jagah hain. Bot 01 me Paste Accounts se UID|Password|2FA wale account import hote hain, password encrypted vault me save hota hai, aur Credential Vault & TOTP Bot 01 ki window ke andar wale tab me hai. Bot 02 ki mini window me profile chunna, Single aur Multiple URL, queue, threads aur delay sab andar hai.","sha256":"4c23aa4758506f3a59d2df62b7224cf680ceb8ba2d5b71c6de5afa6905a9a077","size":339227176,"version":"1.0.2"}
