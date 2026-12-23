@@ -1,0 +1,7 @@
+{
+  "version": "1.0.1",
+  "size": 339186831,
+  "sha256": "70a0cfa52dda92d49cd791d2dc8cb30f612ba4971ec8cc446347b67544a7dee7",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=19Om_72pvToPiGnZoUaQoc4g3lypt5bL9&export=download&confirm=t",
+  "notes": "Design HTML jaisa same kar diya hai: logo, sidebar, icons aur saaray tabs. NEXORA Browser ab asal Chromium hai jo app ke saath install hota hai. Bot 01 me encrypted credential vault, TOTP code aur copy-ready maloomat aa gayi hai. Agli update app ke andar se ho jayegi."
+}
