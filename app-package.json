@@ -1,9 +1,9 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.7",
   "kind": "app",
-  "file": "sa-browser-app-0.1.4.zip",
-  "size": 253772,
-  "sha256": "795c6d639e12d4f48d007953b460f07f80c63073c68573fc8e4242caa13cd121",
-  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.4.zip",
-  "notes": "App update (v0.1.4): Profiles control box redesigned with left and right groups, Bulk buttons show a Please-select-a-profile-first notice, slimmer pagination bar, per-profile browser dropdown, sidebar logo aligned, App Settings redesigned to fit one screen, bot windows are smaller and open as separate draggable windows, and the Facebook Login bot saves the account name and UID after a successful login. Your profiles and data stay safe. Only the small app package downloads; Chromium and Electron stay the same."
+  "file": "sa-browser-app-0.1.7.zip",
+  "size": 256392,
+  "sha256": "1da76ef6be44cb8798065e0be1db888afa1c579b4970d1bbba8ee0cdc54dfaea",
+  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.7.zip",
+  "notes": "App update (v0.1.7): In Profiles, the Bulk Open, Bulk Edit, Bulk Delete and Scan buttons now stay dim and inactive until you select a profile - select one (or Select All) and they light up in colour and work as before. Also includes v0.1.6: the URL Manager window is smaller with two tabs - URL Queue in front and Link Manager in the second tab - so nothing needs scrolling; both bot windows have a full-width title bar with no spacing around it, the Facebook ID Login window is smaller too, and the browser pill in Profiles matches the dark navy theme with the browser colour and a hover glow. Also includes v0.1.5: smaller Automation bot cards and a compact Profile Info popup that fits without scrolling. Your profiles and data stay safe. Only the small app package downloads; Chromium and Electron stay the same."
 }
