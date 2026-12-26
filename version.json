@@ -1,9 +1,8 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "app",
-  "file": "nexora-app-0.1.0.zip",
-  "size": 180531,
-  "sha256": "629bc4849342ae2309348020e013741d09a5c4ce0b679ba3f65652da44909e4a",
-  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/nexora-app-0.1.0.zip",
-  "notes": "App update (v0.1.0): new Create Profile popup with proxy settings, Storage & Cache Cleaner, compact dashboard layout, English-only UI, and the new NEXORA icon. Only the small app package downloads; Chromium and Electron stay the same."
+  "size": 247029,
+  "sha256": "2699d360dd7e6784b030c76973b99ae545ee5c4ded22c4a9c2c9cfd81d1c76dc",
+  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.1.zip",
+  "notes": "App update (v0.1.1): the tool is now SA Browser with a new round logo and a redesigned dashboard (bigger stat cards, filled chart, larger Quick Stats donut and Tools). Your profiles and data stay safe. Only the small app package downloads; Chromium and Electron stay the same. Install the new setup once to get the SA Browser name and icon on your desktop and taskbar."
 }
