@@ -1,9 +1,9 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "kind": "app",
-  "file": "nexora-app-1.0.6.zip",
-  "size": 136316,
-  "sha256": "c302b1145f247107c8fe7301e5718583363d94d86254736480a52afee383c192",
-  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/nexora-app-1.0.6.zip",
-  "notes": "Bot / App update (v1.0.6): Facebook Login bot add hua hai. Sirf app code ka chhota package download hoga, Chromium aur Electron wohi rahen ge — poora tool update nahi hoga."
+  "file": "nexora-app-1.0.7.zip",
+  "size": 144084,
+  "sha256": "cf2b7f23de6430d4364e132021beeb59af1793783ccbad64c88f70c51952a6fd",
+  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/nexora-app-1.0.7.zip",
+  "notes": "Bot / App update (v1.0.7): naya design — 4 tab (Dashboard, Profiles, Automation, App Settings), profile status/Move/Bulk/Clone/FBRL, custom browser engine. Sirf app code ka chhota package download hoga, Chromium aur Electron wohi rahen ge — poora tool update nahi hoga."
 }
