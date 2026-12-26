@@ -1,9 +1,9 @@
 {
-  "version": "1.0.7",
+  "version": "0.1.0",
   "kind": "app",
-  "file": "nexora-app-1.0.7.zip",
-  "size": 144084,
-  "sha256": "cf2b7f23de6430d4364e132021beeb59af1793783ccbad64c88f70c51952a6fd",
-  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/nexora-app-1.0.7.zip",
-  "notes": "Bot / App update (v1.0.7): naya design — 4 tab (Dashboard, Profiles, Automation, App Settings), profile status/Move/Bulk/Clone/FBRL, custom browser engine. Sirf app code ka chhota package download hoga, Chromium aur Electron wohi rahen ge — poora tool update nahi hoga."
+  "file": "nexora-app-0.1.0.zip",
+  "size": 180531,
+  "sha256": "629bc4849342ae2309348020e013741d09a5c4ce0b679ba3f65652da44909e4a",
+  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/nexora-app-0.1.0.zip",
+  "notes": "App update (v0.1.0): new Create Profile popup with proxy settings, Storage & Cache Cleaner, compact dashboard layout, English-only UI, and the new NEXORA icon. Only the small app package downloads; Chromium and Electron stay the same."
 }
