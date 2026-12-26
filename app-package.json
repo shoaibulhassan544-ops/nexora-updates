@@ -1,9 +1,9 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.4",
   "kind": "app",
-  "file": "sa-browser-app-0.1.2.zip",
-  "size": 249453,
-  "sha256": "94a44fc8f440a88b7a9a6b3fa12658102338d4864fcdad4476ef9b38f11ef4ba",
-  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.2.zip",
-  "notes": "App update (v0.1.2): new Profile Info popup with Account & Live 2FA, copy buttons, notes and JSON cookie session; Edit Profile now shows your saved UID, password, 2FA secret and cookies filled in. Your profiles and data stay safe. Only the small app package downloads; Chromium and Electron stay the same."
+  "file": "sa-browser-app-0.1.4.zip",
+  "size": 253772,
+  "sha256": "795c6d639e12d4f48d007953b460f07f80c63073c68573fc8e4242caa13cd121",
+  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.4.zip",
+  "notes": "App update (v0.1.4): Profiles control box redesigned with left and right groups, Bulk buttons show a Please-select-a-profile-first notice, slimmer pagination bar, per-profile browser dropdown, sidebar logo aligned, App Settings redesigned to fit one screen, bot windows are smaller and open as separate draggable windows, and the Facebook Login bot saves the account name and UID after a successful login. Your profiles and data stay safe. Only the small app package downloads; Chromium and Electron stay the same."
 }
