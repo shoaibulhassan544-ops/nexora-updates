@@ -1,9 +1,9 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "kind": "app",
-  "file": "sa-browser-app-0.1.8.zip",
-  "size": 256408,
-  "sha256": "e3763293d150e76f48cf275bc192fd9c8666b01ec4aaaf80fe354bcb78501619",
-  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.8.zip",
-  "notes": "App update (v0.1.8): Fixed a glitch in the separate bot windows - changing Threads, Browser or Delay in the URL Manager or Facebook ID Login window no longer brings the main tool window into view, and the bot window now fits fully with nothing cut off on the right. Also removed the stats strip under the Automation bot cards. Your profiles and data stay safe. Only the small app package downloads; Chromium and Electron stay the same."
+  "file": "sa-browser-app-0.1.9.zip",
+  "size": 258515,
+  "sha256": "a22f36f2c802672c532f8c6b084ed0be2371006fd909c93265ddc1845e633c8b",
+  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.9.zip",
+  "notes": "App update (v0.1.9): URL Manager has a new flow - no profile selection needed. Add links and each link opens in all your login profiles one by one, link by link (first link in every profile, then the next link), with Threads, Delay, Now Reviewing and Confirm/Skip/Retry review buttons. Link Manager tab stays the same. Your profiles and data stay safe. Only the small app package downloads; Chromium and Electron stay the same."
 }
