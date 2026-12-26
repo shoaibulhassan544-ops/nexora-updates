@@ -1,9 +1,9 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "kind": "app",
-  "file": "sa-browser-app-0.1.1.zip",
-  "size": 247029,
-  "sha256": "2699d360dd7e6784b030c76973b99ae545ee5c4ded22c4a9c2c9cfd81d1c76dc",
-  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.1.zip",
-  "notes": "App update (v0.1.1): the tool is now SA Browser with a new round logo and a redesigned dashboard (bigger stat cards, filled chart, larger Quick Stats donut and Tools). Your profiles and data stay safe. Only the small app package downloads; Chromium and Electron stay the same. Install the new setup once to get the SA Browser name and icon on your desktop and taskbar."
+  "file": "sa-browser-app-0.1.2.zip",
+  "size": 249453,
+  "sha256": "94a44fc8f440a88b7a9a6b3fa12658102338d4864fcdad4476ef9b38f11ef4ba",
+  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.2.zip",
+  "notes": "App update (v0.1.2): new Profile Info popup with Account & Live 2FA, copy buttons, notes and JSON cookie session; Edit Profile now shows your saved UID, password, 2FA secret and cookies filled in. Your profiles and data stay safe. Only the small app package downloads; Chromium and Electron stay the same."
 }
