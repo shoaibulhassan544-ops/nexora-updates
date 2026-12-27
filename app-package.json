@@ -1,9 +1,9 @@
 {
-  "version": "0.1.12",
+  "version": "0.1.13",
   "kind": "app",
-  "file": "sa-browser-app-0.1.12.zip",
-  "size": 267220,
-  "sha256": "58d09e289bf2fdbdd25fb374173d6501cdf7f2edf9332db889916e433c5f381a",
-  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.12.zip",
-  "notes": "App update (v0.1.12): URL Manager now matches the approved timer design - choose Profiles Source (All login profiles or All Chrome profiles, with or without Facebook login), set Open Time Per Profile with 10/20/30/40/50/60 second presets or a custom seconds/minutes value, watch the countdown ring on the Now Reviewing card, and press Confirm when Time complete shows. Nothing advances on its own. Links still run link by link across all profiles with your Threads limit, and the CSV report now shows each profile's actual open time. Also includes v0.1.11: every popup is compact, neat and clean like the screenshots - Create Profile, Edit Profile, Profile Info, Paste Accounts, Cache Cleaner, Groups, Bulk Edit, confirm dialogs and a beautiful Software Update download popup with logo, version, size, progress bar, speed and time left - all fitting without scrolling. Only the small app package downloads; Chromium and Electron stay the same."
+  "file": "sa-browser-app-0.1.13.zip",
+  "size": 268071,
+  "sha256": "aec96738270314002a8df43c47ca8d0ff27922a1d5d7d94e52d387547c829647",
+  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.13.zip",
+  "notes": "App update (v0.1.13): URL Manager buttons fixed - Add to Queue, Start and the URL Queue / Link Manager tabs now respond again. Add a website or YouTube link, choose All Chrome profiles or All login profiles, set the open time (10-60 second presets or custom), press Add to Queue to see the tasks, then Start and your profiles open the link with your Threads limit. If a link cannot be added, the reason is shown clearly instead of nothing happening. The URL Manager window is now small and neat like the Facebook Login window (740x560) with everything fitting without scrolling. Only the small app package downloads; Chromium and Electron stay the same."
 }
