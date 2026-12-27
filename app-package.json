@@ -1,9 +1,9 @@
 {
-  "version": "0.1.9",
+  "version": "0.1.10",
   "kind": "app",
-  "file": "sa-browser-app-0.1.9.zip",
-  "size": 258515,
-  "sha256": "a22f36f2c802672c532f8c6b084ed0be2371006fd909c93265ddc1845e633c8b",
-  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.9.zip",
-  "notes": "App update (v0.1.9): URL Manager has a new flow - no profile selection needed. Add links and each link opens in all your login profiles one by one, link by link (first link in every profile, then the next link), with Threads, Delay, Now Reviewing and Confirm/Skip/Retry review buttons. Link Manager tab stays the same. Your profiles and data stay safe. Only the small app package downloads; Chromium and Electron stay the same."
+  "file": "sa-browser-app-0.1.10.zip",
+  "size": 262238,
+  "sha256": "5973eb2fe4a1967ef169a863d06f9c26738fb76490ead4d055116fbf9ecd9b77",
+  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.10.zip",
+  "notes": "App update (v0.1.10): Create Profile (Single and Bulk) Folder Group now has built-in groups - Default, USA Ids, Fresh Live IDs, Page Create, Video Upload Success, Video Upload Fail and Recovery Queue - plus Create New Group at the end of the dropdown to make your own group and create profiles in it. Bulk Create now matches the reference layout: Profiles Count (leave the box empty to generate that many blank profiles), Folder Group, Browser Engine, Start URL, Quick Note, and a Bulk Accounts & Cookies box with working Load .TXT File and Import JSON Cookies buttons. The same groups show in the Profiles filter, Move menu and Facebook Login bot. Your existing groups, profiles and data stay safe. Only the small app package downloads; Chromium and Electron stay the same."
 }
