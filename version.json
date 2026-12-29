@@ -1,9 +1,9 @@
 {
-  "version": "0.1.13",
+  "version": "0.1.16",
   "kind": "app",
-  "file": "sa-browser-app-0.1.13.zip",
-  "size": 268071,
-  "sha256": "aec96738270314002a8df43c47ca8d0ff27922a1d5d7d94e52d387547c829647",
-  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.13.zip",
-  "notes": "App update (v0.1.13): URL Manager buttons fixed - Add to Queue, Start and the URL Queue / Link Manager tabs now respond again. Add a website or YouTube link, choose All Chrome profiles or All login profiles, set the open time (10-60 second presets or custom), press Add to Queue to see the tasks, then Start and your profiles open the link with your Threads limit. If a link cannot be added, the reason is shown clearly instead of nothing happening. The URL Manager window is now small and neat like the Facebook Login window (740x560) with everything fitting without scrolling. Only the small app package downloads; Chromium and Electron stay the same."
+  "file": "sa-browser-app-0.1.16.zip",
+  "size": 272547,
+  "sha256": "b19155612c9edad792f467b1dd4453f2e50288686b4fbf1ada4206c4a3112f41",
+  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.16.zip",
+  "notes": "App update (v0.1.16): Deleting a profile now removes everything from your computer - its browser folder, cookies, cache, saved login/2FA/cookies and all its files. Bulk Delete does the same, and if any file cannot be deleted the tool tells you clearly instead of saying deleted. The version shown in the sidebar, promo card and About now always matches the installed update. Only the small app package downloads; Chromium and Electron stay the same."
 }
