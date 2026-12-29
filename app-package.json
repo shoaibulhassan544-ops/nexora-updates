@@ -1,9 +1,9 @@
 {
-  "version": "0.1.16",
+  "version": "0.2.0",
   "kind": "app",
-  "file": "sa-browser-app-0.1.16.zip",
-  "size": 272547,
-  "sha256": "b19155612c9edad792f467b1dd4453f2e50288686b4fbf1ada4206c4a3112f41",
-  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.1.16.zip",
-  "notes": "App update (v0.1.16): Deleting a profile now removes everything from your computer - its browser folder, cookies, cache, saved login/2FA/cookies and all its files. Bulk Delete does the same, and if any file cannot be deleted the tool tells you clearly instead of saying deleted. The version shown in the sidebar, promo card and About now always matches the installed update. Only the small app package downloads; Chromium and Electron stay the same."
+  "file": "sa-browser-app-0.2.0.zip",
+  "size": 280498,
+  "sha256": "7daf8942a72ff46329c5c096bac40b647c4584406eb433479e02e0ed62529934",
+  "downloadUrl": "https://raw.githubusercontent.com/shoaibulhassan544-ops/nexora-updates/main/sa-browser-app-0.2.0.zip",
+  "notes": "App update (v0.2.0): License activation is here. Enter your SA-XXXX-XXXX-XXXX key once to activate SA Browser on this device (Trial, Monthly, Yearly or Lifetime VIP). Your plan and days left show in the top bar, and App Settings has a License section with Change Key, Check Again and Deactivate. Your profiles and data stay safe. Only the small app package downloads; Chromium and Electron stay the same."
 }
